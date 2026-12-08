@@ -12,10 +12,10 @@ Animação 3D interativa da colocação das rochas intrusivas de Taió (SC) num 
 |---|---|
 | 0 | Pacote sedimentar, antes do magmatismo |
 | 1 | Câmaras magmáticas na base, uma de cada grupo |
-| 2 e 3 | Baixo-Ti: diques e depois soleiras |
-| 4 e 5 | Alto-Ti: diques e depois soleiras |
-| 6 | Alto-Ti: fingers |
-| 7 | Erosão até o relevo atual |
+| 2 | Baixo-Ti sobe em quatro degraus: dique e depois soleira em cada um (Itararé, Rio Bonito, Irati e a parte mais rasa) |
+| 3 | Alto-Ti repete a subida em degraus |
+| 4 | Alto-Ti: fingers |
+| 5 | Erosão até o relevo atual |
 
 ## Funcionalidades
 
@@ -34,7 +34,7 @@ Animação 3D interativa da colocação das rochas intrusivas de Taió (SC) num 
 | Fontes diferentes para Alto-Ti e Baixo-Ti | Interpretação do autor |
 | Diques em profundidade | Inferidos |
 | Câmaras magmáticas, condutos, soleiras profundas, formas e profundidades | Esquemáticos |
-| Ordem de colocação (Baixo-Ti e depois Alto-Ti; dique, soleira, finger) | **Hipótese de trabalho** |
+| Ordem de colocação (Baixo-Ti e depois Alto-Ti; subida em degraus de dique e soleira; fingers) | **Hipótese de trabalho** |
 | Tempos, avanço do magma e brilho | Recurso visual, sem escala de tempo |
 | Rocha acima do relevo atual e a erosão | Esquemáticas, sem espessura medida |
 | Texturas de rocha | Geradas por inteligência artificial, ilustrativas |
@@ -43,7 +43,7 @@ Nas faces do bloco aparecem projetados corpos próximos (até 9 km de cada lado 
 
 ## Uso
 
-Abrir `modelo_evolutivo.html` em um navegador com WebGL. A biblioteca three.js é carregada de CDN, por isso é preciso ter internet. O arquivo tem cerca de 13 MB. O parâmetro `?t=` abre a animação parada em um instante (de 0 a 8.6).
+Abrir `modelo_evolutivo.html` em um navegador com WebGL. A biblioteca three.js é carregada de CDN, por isso é preciso ter internet. O arquivo tem cerca de 13 MB. O parâmetro `?t=` abre a animação parada em um instante (de 0 a 12.6).
 
 ## Estrutura
 
