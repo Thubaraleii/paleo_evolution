@@ -7,7 +7,7 @@ Este arquivo lista o software de terceiros usado nas páginas e na geração del
 
 | Componente | Como é usado | Licença |
 |---|---|---|
-| three.js 0.169.0 (com OrbitControls) | Carregada de cdn.jsdelivr.net | MIT |
+| three.js 0.169.0 (com OrbitControls) | Cópia em `vendor/three/` (baixada de cdn.jsdelivr.net) | MIT |
 
 ## Usados só na geração (não são redistribuídos aqui)
 

@@ -43,7 +43,7 @@ Nas faces do bloco aparecem projetados corpos próximos (até 9 km de cada lado 
 
 ## Uso
 
-Abrir `modelo_evolutivo.html` em um navegador com WebGL. A biblioteca three.js é carregada de CDN, por isso é preciso ter internet. O arquivo tem cerca de 13 MB. O parâmetro `?t=` abre a animação parada em um instante (de 0 a 12.6).
+Abrir `modelo_evolutivo.html` em um navegador com WebGL. A biblioteca three.js 0.169.0 (MIT) vem junto da página, na pasta `vendor/three/` (arquivos baixados de cdn.jsdelivr.net e conferidos pelo hash que o CDN publica; mantenha a pasta ao lado do HTML). A página não faz requisição externa para funcionar. O arquivo tem cerca de 13 MB. O parâmetro `?t=` abre a animação parada em um instante (de 0 a 12.6).
 
 ## Estrutura
 
