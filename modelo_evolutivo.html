@@ -33,6 +33,14 @@
 .g[class*="c-"] button.on { background:var(--c); color:#04121f; font-weight:600; }
 .g.c-link button { border-style:dashed; }
 .g[class*="c-"] input[type=range] { height:28px; }
+/* tema claro (body.claro) das paginas three.js: a cena 3D ja e clara nos dois temas; muda barra, legenda e avisos */
+body.claro { --bg:#F4F6FA; --painel:#FFFFFF; --txt:#071729; --ac:#0a7fa3; --cinza:#4a5a6c; }
+body.claro .c-camadas { --c:#0a7fa3; } body.claro .c-fundo { --c:#6a56d6; } body.claro .c-camera { --c:#4a6d8f; }
+body.claro .c-corte { --c:#c2336f; } body.claro .c-tempo { --c:#b36b00; } body.claro .c-analise { --c:#3a4a5c; } body.claro .c-link { --c:#5b6b7c; }
+body.claro .g[class*="c-"] > span:first-child { color:#4a5a6c; }
+body.claro .g[class*="c-"] button.on { color:#FFFFFF; }
+body.claro #legenda, body.claro #avisocorte, body.claro #quadro { background:rgba(255,255,255,.94); color:#071729; box-shadow:0 2px 10px rgba(0,0,0,.15); }
+body.claro #aviso, body.claro #avisocorte, body.claro #quadro small { color:#3a4a5c; border-color:#c8d0dc; }
 
  #cena { position:relative; background:radial-gradient(ellipse at 50% 35%, #f6f8fb 0%, #cfd8e3 100%); }
  canvas { display:block; touch-action:none; }
@@ -51,6 +59,7 @@
  <div class="g c-corte" id="cortes"><span>Corte</span><button data-k="centros" class="on">Pelos dois centros</button><button data-k="ns">Norte–Sul</button><button data-k="lo">Leste–Oeste</button><button data-k="off">Sem corte</button><input id="pos" type="range" min="0" max="100" value="50" style="width:110px" aria-label="Posição do corte"><button id="inverter">Inverter lado</button></div>
  <div class="g c-camera" id="vistas"><span>Câmera</span><button data-v="obliqua">Oblíqua</button><button data-v="lado">Perfil</button><button data-v="topo">Planta</button><button id="girar">Girar</button></div>
  <div class="g c-fundo" id="aparencia"><span>Aparência</span><button id="raiox">Ver por dentro</button></div>
+ <div class="g c-fundo" id="tema"><span>Tema</span><button id="t-esc" class="on">Escuro</button><button id="t-cla">Claro</button></div>
  <div class="g c-analise" id="grleg"><span>Painel</span><button id="bleg" class="on">Legenda</button></div>
  <div class="g c-tempo" id="etapas"><span>Etapa</span></div>
  <div class="g c-tempo" id="tempo-g"><button id="play">▶ Rodar</button><input id="tempo" type="range" min="0" max="1260" value="0" aria-label="Linha do tempo"><select id="vel" aria-label="Velocidade"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>
@@ -334,6 +343,8 @@ function aplicarDentro() {
   verTopo(); for (const m of nasFaces) m.visible = !dentro;
   posicionarCorte();
 }
+document.getElementById('t-esc').onclick = () => { document.body.classList.remove('claro'); document.getElementById('t-esc').classList.add('on'); document.getElementById('t-cla').classList.remove('on'); };
+document.getElementById('t-cla').onclick = () => { document.body.classList.add('claro'); document.getElementById('t-cla').classList.add('on'); document.getElementById('t-esc').classList.remove('on'); };
 document.getElementById('raiox').onclick = e => { dentro = !dentro; e.target.classList.toggle('on', dentro); aplicarDentro(); };
 document.getElementById('bleg').onclick = e => { const l = document.getElementById('legenda'); const v = l.style.display === 'none'; l.style.display = v ? '' : 'none'; e.target.classList.toggle('on', v); };
 
